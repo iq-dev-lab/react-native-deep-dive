@@ -1,0 +1,117 @@
+# Node / npm / yarn / pnpm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.yarn/cache
+.yarn/install-state.gz
+
+# React Native / Metro
+.metro-health-check*
+.metro-cache/
+metro.config.local.js
+*.jsbundle
+*.hbc
+
+# Expo (혹시)
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# iOS
+ios/Pods/
+ios/build/
+ios/DerivedData/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/project.xcworkspace/xcuserdata/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+Podfile.lock
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/app/release/
+android/captures/
+android/local.properties
+android/keystores/
+*.keystore
+!debug.keystore
+*.jks
+*.apk
+*.aab
+.cxx/
+
+# Kotlin / Java
+*.class
+*.jar
+hs_err_pid*
+
+# IDE — IntelliJ / Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# IDE — VS Code
+.vscode/
+
+# IDE — Xcode misc
+*.tmproj
+*.tmproject
+tmtags
+
+# CocoaPods
+ios/Pods/Pods.xcodeproj/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Environment
+.env
+.env.local
+.env.*.local
+local.properties
+
+# Logs
+*.log
+logs/
+
+# Coverage / Tests
+coverage/
+.nyc_output/
+
+# Build outputs
+build/
+out/
+target/
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temp
+*.tmp
+*.swp
+*.bak
+*~
